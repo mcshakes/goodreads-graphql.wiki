@@ -12,13 +12,15 @@
 2) Navigate to `http://localhost:4000/` on your browser and you will see GraphqQL Playground.
 3) Try running the following query mutation:
 
-```{
+```
+{
   author(name: "Stephen King") {
     id
     name
     link
   }
-}```
+}
+```
 
 
 
